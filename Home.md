@@ -1,1 +1,7 @@
-![](IMG_8291.jpeg)Welcome to the healthcare wiki!
+# 
+***
+
+![](https://raw.githubusercontent.com/esosaizekor/healthcare/main/IMG_8291.jpeg)
+# 
+***
+![](https://raw.githubusercontent.com/esosaizekor/healthcare/main/IMG_8292.jpeg)
